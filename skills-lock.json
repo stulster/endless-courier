@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "grill-me": {
+      "source": "alirezarezvani/claude-skills",
+      "commit": "d3cc4c620288c571a95efc898edc91f522acaa7f",
+      "sourceType": "github",
+      "skillPath": "engineering/grill-me/skills/grill-me/SKILL.md",
+      "computedHash": "4ae6eb12a445a503984a89d6c51ba5aa7fefcd394264b00e284466b8c4ed8e24"
+    }
+  }
+}
